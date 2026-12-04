@@ -1,9 +1,9 @@
 # kaskenov/tap
 
 ```sh
-brew install kaskenov/tap/lapin
+brew install kaskenov/tap/lapin-vpn
 ```
 
 | Formula | Description |
 | --- | --- |
-| `lapin` | Split-tunnel VPN CLI. Builds from source and depends on `openconnect` and `vpn-slice`. |
+| `lapin-vpn` | Split-tunnel VPN CLI. Installs the `lapin` command. Builds from source and depends on `openconnect` and `vpn-slice`. |

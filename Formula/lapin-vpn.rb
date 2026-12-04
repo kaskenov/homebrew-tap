@@ -1,4 +1,4 @@
-class Lapin < Formula
+class LapinVpn < Formula
   desc "Split-tunnel VPN CLI for openconnect and vpn-slice"
   homepage "https://github.com/kaskenov/lapin-vpn"
   url "https://github.com/kaskenov/lapin-vpn/archive/refs/tags/v0.2.2.tar.gz"
