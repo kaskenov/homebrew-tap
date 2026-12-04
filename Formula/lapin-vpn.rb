@@ -1,21 +1,16 @@
 class LapinVpn < Formula
   desc "Split-tunnel VPN CLI for openconnect and vpn-slice"
   homepage "https://github.com/kaskenov/lapin-vpn"
-  url "https://github.com/kaskenov/lapin-vpn/archive/refs/tags/v0.2.2.tar.gz"
-  sha256 "a021f9be3b3834d729c58b193dae9f13474a6a48e52d623a6347a9afb5974aa6"
+  url "https://github.com/kaskenov/lapin-vpn/releases/download/v0.2.3/lapin-0.2.3-macos-universal.zip"
+  sha256 "62a121094c5e72c785b9cb48ecf9233ff8df9b23e61cc80fab372770754e61d5"
   license "MIT"
 
-  depends_on xcode: ["15.0", :build]
   depends_on macos: :ventura
   depends_on "openconnect"
   depends_on "vpn-slice"
 
   def install
-    system "swift", "build", "--disable-sandbox", "--configuration", "release"
-    bin_dir = Utils.safe_popen_read(
-      "swift", "build", "--disable-sandbox", "--configuration", "release", "--show-bin-path"
-    ).strip
-    bin.install "#{bin_dir}/lapin"
+    bin.install "lapin"
   end
 
   def caveats
