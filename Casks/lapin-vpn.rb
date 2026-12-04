@@ -1,6 +1,6 @@
 cask "lapin-vpn" do
-  version "0.2.3"
-  sha256 "62a121094c5e72c785b9cb48ecf9233ff8df9b23e61cc80fab372770754e61d5"
+  version "0.3.0"
+  sha256 "87b9ff4a799c0e54ab49954312c13044ca1c2a5928583f01257e5a8051e9f38e"
 
   url "https://github.com/kaskenov/lapin-vpn/releases/download/v#{version}/lapin-#{version}-macos-universal.zip"
   name "lapin"
@@ -12,6 +12,9 @@ cask "lapin-vpn" do
   depends_on macos: :ventura
 
   binary "lapin"
+  bash_completion "completions/lapin.bash"
+  zsh_completion "completions/_lapin"
+  fish_completion "completions/lapin.fish"
 
   caveats <<~EOS
     lapin is a foreground CLI. Create a profile with `lapin create`,
