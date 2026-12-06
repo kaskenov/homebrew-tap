@@ -1,6 +1,6 @@
 cask "lapin-vpn" do
-  version "0.9.1"
-  sha256 "e3edd3bc7285a821730d76b623bbef19112574dce83835c69b3a06d246747d7d"
+  version "0.9.2"
+  sha256 "ce4faf45573def1e043589c1a20a084986a7965da03eeabd8dc92f9ff2561639"
 
   url "https://github.com/kaskenov/lapin-vpn/releases/download/v#{version}/lapin-#{version}-macos-universal.zip"
   name "lapin"
