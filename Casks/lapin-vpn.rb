@@ -1,6 +1,6 @@
 cask "lapin-vpn" do
-  version "0.9.2"
-  sha256 "ce4faf45573def1e043589c1a20a084986a7965da03eeabd8dc92f9ff2561639"
+  version "0.9.3"
+  sha256 "2ab3b2d1aaba527a8daf9488ae71537382cfb7207d4ddab32748a38bb11eab33"
 
   url "https://github.com/kaskenov/lapin-vpn/releases/download/v#{version}/lapin-#{version}-macos-universal.zip"
   name "lapin"
@@ -20,7 +20,5 @@ cask "lapin-vpn" do
     Create a profile with `lapin create`, then connect with `lapin <profile>`
     (it calls sudo itself), or `lapin up <profile> -d` to keep it running in
     the background.
-
-    SwiftBar/xbar plugin: #{staged_path}/integrations/swiftbar/lapin.30s.sh
   EOS
 end
